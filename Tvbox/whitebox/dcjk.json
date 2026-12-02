@@ -1,7 +1,6 @@
-//20260915
 {
 	"urls": [
-{
+		{
 			"name": "🇨🇳aikan1加速",
 			"url": "https://ghproxy.net/https://raw.githubusercontent.com/linze2024/asd/refs/heads/main/home/livestv/fm/aikan1/api.json"
 		},
@@ -17,19 +16,15 @@
 			"name": "🌈heihe",
 			"url": "https://dl.kstore.dev/download/9074/tvboxlive/heihe.txt"
 		},
-  {
+		{
 			"name": "🌈heihe备份",
 			"url": "http://d.kstore.dev/download/9074/tvboxlive/heihe.txt"
-		},
- {
-			"name": "宝盒",
-			"url": "https://盒子迷.top/禁止贩卖"
 		},
 		{
 			"name": "💦erxiao",
 			"url": "https://dl.kstore.dev/download/9074/tvboxqq/fmjk/erxiao/erxiao.txt"
 		},
-{
+		{
 			"name": "💦erxiao备份",
 			"url": "http://d.kstore.dev/download/9074/tvboxqq/fmjk/erxiao/erxiao.txt"
 		},
@@ -37,47 +32,49 @@
 			"name": "♻️home在线",
 			"url": "https://dl.kstore.dev/download/9074/tvboxlive/oldhomelive.txt"
 		},
-  {
+		{
 			"name": "♻️home在线备份",
 			"url": "http://d.kstore.dev/download/9074/tvboxlive/oldhomelive.txt"
 		},
 		{
-			"name": "王二小",
+			"name": "王二小放牛娃",
 			"url": "http://tvbox.王二小放牛娃.top"
 		},
-{
+		{
 			"name": "王二小New",
 			"url": "https://9280.kstore.vip/newwex.json"
 		},
-{
+		{
+			"name": "盒子迷",
+			"url": "https://盒子迷.top/禁止贩卖"
+		},
+		{
 			"name": "宝盒",
 			"url": "http://宝盒接口.top"
 		},
-{
+		{
 			"name": "哈基米",
 			"url": "https://17264.kstore.space/哈基米.png"
 		},
-{
+		{
 			"name": "肥猫",
 			"url": "http://肥猫.net/tv"
 		},
-{
+		{
 			"name": "WMZ",
 			"url": "https://8815.kstore.vip/tvbox/wmz"
 		},
-{
-			"name": "嗷呜",
+		{
+			"name": "嗷呜备用",
 			"url": "https://9763.kstore.vip/aowu.json"
 		},
-{
+		{
 			"name": "嗷呜主接口",
 			"url": "http://www.英格里希嗷呜.top/tv"
 		},
-
-{
+		{
 			"name": "南风",
-			"https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+			"url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
 		}
-		
 	]
 }
