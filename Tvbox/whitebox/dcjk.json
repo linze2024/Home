@@ -42,8 +42,41 @@
 			"url": "http://d.kstore.dev/download/9074/tvboxlive/oldhomelive.txt"
 		},
 		{
-			"name": "机缘巧盒-主线",
-			"url": "https://gitee.com/li-shengkai/qh/raw/master/ys.json"
+			"name": "王二小",
+			"url": "http://tvbox.王二小放牛娃.top"
+		},
+{
+			"name": "王二小New",
+			"url": "https://9280.kstore.vip/newwex.json"
+		},
+{
+			"name": "宝盒",
+			"url": "http://宝盒接口.top"
+		},
+{
+			"name": "哈基米",
+			"url": "https://17264.kstore.space/哈基米.png"
+		},
+{
+			"name": "肥猫",
+			"url": "http://肥猫.net/tv"
+		},
+{
+			"name": "WMZ",
+			"url": "https://8815.kstore.vip/tvbox/wmz"
+		},
+{
+			"name": "嗷呜",
+			"url": "https://9763.kstore.vip/aowu.json"
+		},
+{
+			"name": "嗷呜主接口",
+			"url": "http://www.英格里希嗷呜.top/tv"
+		},
+
+{
+			"name": "南风",
+			"https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
 		}
 		
 	]
